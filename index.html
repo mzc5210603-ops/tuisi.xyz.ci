@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LOTUS · 幸运抽签</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='16' fill='%238b1a1a'/><text x='16' y='23' font-size='19' text-anchor='middle' fill='%23ffd700'>签</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="temple">
+  <header><span class="orn">❖</span><h1>LOTUS</h1><span class="orn">❖</span><p>幸运抽签 · 让命运替你决定</p></header>
+  <div class="wheel-wrap">
+    <div class="pointer"></div>
+    <canvas id="wheel" width="400" height="400"></canvas>
+    <div class="center" id="spinBtn">抽</div>
+  </div>
+  <div class="result" id="result">点击中央「抽」字开始</div>
+  <div class="setup">
+    <textarea id="items" placeholder="每行一个选项">吃火锅
+看电影
+宅在家
+去散步
+点外卖
+打电话</textarea>
+    <button id="apply">更新选项</button>
+  </div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
