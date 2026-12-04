@@ -1,0 +1,20 @@
+/* LOTUS · 红金+深红 · 转盘 */
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:radial-gradient(circle at 50% 20%,#a52a2a,#5c1010 70%);color:#ffd700;font-family:-apple-system,"Segoe UI","PingFang SC",sans-serif;min-height:100vh}
+.temple{max-width:620px;margin:0 auto;padding:40px 24px 60px;text-align:center}
+header h1{font-family:Georgia,serif;font-size:40px;letter-spacing:10px;display:inline-block;margin:0 14px}
+.orn{color:#ffb84d;font-size:20px}
+header p{font-size:11px;color:#e8a860;letter-spacing:3px;margin-top:8px}
+.wheel-wrap{position:relative;width:400px;height:400px;margin:36px auto 24px;max-width:100%}
+#wheel{max-width:100%;width:400px;height:400px;box-shadow:0 0 0 8px #7a1a1a,0 0 0 12px #ffd700,0 16px 50px rgba(0,0,0,.5);border-radius:50%}
+.pointer{position:absolute;top:-14px;left:50%;transform:translateX(-50%);width:0;height:0;border-left:14px solid transparent;border-right:14px solid transparent;border-top:28px solid #ffd700;z-index:5}
+.center{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:70px;height:70px;border-radius:50%;background:#ffd700;color:#8b1a1a;font-family:Georgia,serif;font-size:28px;font-weight:bold;display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 4px 16px rgba(0,0,0,.5);z-index:6;user-select:none}
+.center:hover{background:#ffe866;transform:translate(-50%,-50%) scale(1.08)}
+.center.spinning{pointer-events:none;opacity:.7}
+.result{font-family:Georgia,serif;font-size:22px;min-height:40px;margin-bottom:28px;color:#ffe866}
+.result.pick{font-size:28px;animation:pop .4s}
+@keyframes pop{0%{transform:scale(.5)}70%{transform:scale(1.15)}100%{transform:scale(1)}}
+.setup{max-width:400px;margin:0 auto;text-align:left}
+.setup textarea{width:100%;height:120px;background:rgba(0,0,0,.2);border:1px solid #c9973f;border-radius:10px;padding:14px;color:#ffe866;font-family:ui-monospace,monospace;font-size:13px;line-height:1.7;outline:none;resize:vertical}
+.setup button{width:100%;margin-top:12px;background:#ffd700;color:#8b1a1a;border:0;padding:12px;border-radius:8px;font-size:13px;font-weight:700;cursor:pointer}
+@media(max-width:450px){.wheel-wrap,#wheel{width:320px;height:320px}header h1{font-size:30px}}
